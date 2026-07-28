@@ -1,0 +1,5 @@
+.app{min-height:100vh;background:#07131f;color:#fff;padding:20px;font-family:Arial}
+h1{color:#61d3ff}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.panel{background:#102437;border:2px solid #61d3ff;border-radius:10px;padding:20px;min-height:150px}
+.big{min-height:420px}
